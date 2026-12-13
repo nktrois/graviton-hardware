@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Graviton: ESP32-C6 motorized focuser and EQ5 equatorial mount controller"
+message: "If you use this hardware design or firmware, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: "Hugo"
+    family-names: "Lefer"
+    orcid: "https://orcid.org/0009-0005-0912-6739"
+repository-code: "https://github.com/nktrois/graviton-hardware"
+url: "https://github.com/nktrois/graviton"
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-SA-4.0
+keywords:
+  - astronomy
+  - telescope-focuser
+  - eq5-mount
+  - moonlite
+  - lx200
+  - esp32-c6
+  - 3d-printing
